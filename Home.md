@@ -2,8 +2,7 @@
 
 ***
 
-Usage: /opt/ctan/ctan.sh <options> [...]
-operations:
+Usage: /opt/ctan/ctan.sh **options** _argument_
 * -h|--help (Prints this help message)
 * -s|--search {pkg|string} (Search package by specific name or string)
 * -l|--list (List available packages)
